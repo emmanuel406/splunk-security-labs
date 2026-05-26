@@ -1,4 +1,4 @@
-# Lab 02: Buttercup Enterprise — Web Log Analysis & Dashboard Build
+# Lab 01: Buttercake Enterprise — Web Log Analysis & Dashboard Build
 
 **Level:** Beginner  
 **Time:** 60–90 minutes  
@@ -9,7 +9,7 @@
 
 ## Scenario
 
-Buttercup Enterprise is an online clothing retailer. You have been given access to their web server logs. Three internal teams each need answers from the same dataset — the IT Operations team, the DevOps team, and the Business Analytics team. Your job is to build the searches and a shared dashboard that answers all three.
+buttercake Enterprise is an online clothing retailer. You have been given access to their web server logs. Three internal teams each need answers from the same dataset — the IT Operations team, the DevOps team, and the Business Analytics team. Your job is to build the searches and a shared dashboard that answers all three.
 
 This mirrors a real engagement pattern: one data source, multiple stakeholders, one Splunk app delivering value to all of them.
 
@@ -18,14 +18,14 @@ This mirrors a real engagement pattern: one data source, multiple stakeholders, 
 ## Step 1: Create the Splunk App
 
 1. Go to Apps > Manage Apps > Create App
-2. Name: `Buttercup Enterprise`, Folder: `buttercup_enterprise`, Version: `1.0`
+2. Name: `buttercake Enterprise`, Folder: `buttercake_enterprise`, Version: `1.0`
 3. Save — you will now see the app in the Apps menu
 
 ---
 
 ## Step 2: Add the Data
 
-Upload `sample-data/buttercup-access.log` via Settings > Add Data > Upload. Set sourcetype to `access_combined`, index to `main`.
+Upload `sample-data/buttercake-access.log` via Settings > Add Data > Upload. Set sourcetype to `access_combined`, index to `main`.
 
 ![Data ingest success screen](../../assets/screenshots/lab-02-step2-data-ingest.png)
 
@@ -51,7 +51,7 @@ index=main sourcetype=access_combined
 
 ![IT Ops timechart solution](../../assets/screenshots/lab-02-step3-itops-timechart.png)
 
-Save as a panel to a new dashboard named `Buttercup Enterprise`. Panel title: `IT Ops Web Server Status Codes Over Time`. Visualisation: Line or Area Chart.
+Save as a panel to a new dashboard named `buttercake Enterprise`. Panel title: `IT Ops Web Server Status Codes Over Time`. Visualisation: Line or Area Chart.
 
 ---
 
@@ -146,9 +146,9 @@ Save as: `Security and Fraud Customer Locations` — Cluster Map.
 
 ## Final Dashboard
 
-After adding all panels your Buttercup Enterprise dashboard looks like this:
+After adding all panels your buttercake Enterprise dashboard looks like this:
 
-![Completed Buttercup Enterprise dashboard](../../assets/screenshots/lab-02-dashboard-overview.png)
+![Completed buttercake Enterprise dashboard](../../assets/screenshots/lab-02-dashboard-overview.png)
 
 The final dashboard shows £1,045.64 in lost revenue, Windows as the most popular OS, and the full timechart of web browser failures — all from a single web access log source.
 
